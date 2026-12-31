@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyEnglish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div>
+                <h1>EasyEnglish <span>✦</span></h1>
+                <p>Your English journey starts here.</p>
+            </div>
+            <div class="avatar">👨‍🎓</div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>🔥</span>
+                <strong>1 day</strong>
+                <small>Streak</small>
+            </div>
+
+            <div class="stat-card">
+                <span>📚</span>
+                <strong id="word-count">0</strong>
+                <small>Words learned</small>
+            </div>
+
+            <div class="stat-card">
+                <span>⭐</span>
+                <strong id="xp-count">0</strong>
+                <small>Total XP</small>
+            </div>
+        </section>
+
+        <section class="daily-card">
+            <div>
+                <p class="eyebrow">YOUR DAILY GOAL</p>
+                <h2>Learn something new today!</h2>
+                <p>Small steps make big progress.</p>
+                <button id="start-button">Start learning →</button>
+            </div>
+            <div class="daily-icon">🚀</div>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <h2>Your learning path</h2>
+                <p>Complete lessons to unlock new ones.</p>
+            </div>
+        </section>
+
+        <section class="learning-path">
+
+            <div class="lesson active" data-lesson="1">
+                <div class="lesson-icon">📖</div>
+                <div class="lesson-info">
+                    <h3>First words</h3>
+                    <p>Basic English vocabulary</p>
+                    <span>10 words · Beginner</span>
+                </div>
+                <button class="lesson-button">START</button>
+            </div>
+
+            <div class="path-line"></div>
+
+            <div class="lesson locked">
+                <div class="lesson-icon">🏡</div>
+                <div class="lesson-info">
+                    <h3>Everyday life</h3>
+                    <p>Daily activities and verbs</p>
+                    <span>Coming soon</span>
+                </div>
+                <div class="lock">🔒</div>
+            </div>
+
+            <div class="path-line"></div>
+
+            <div class="lesson locked">
+                <div class="lesson-icon">🌍</div>
+                <div class="lesson-info">
+                    <h3>Around the world</h3>
+                    <p>Places and travel</p>
+                    <span>Coming soon</span>
+                </div>
+                <div class="lock">🔒</div>
+            </div>
+
+            <div class="path-line"></div>
+
+            <div class="lesson locked">
+                <div class="lesson-icon">💬</div>
+                <div class="lesson-info">
+                    <h3>Speak English</h3>
+                    <p>Practice conversations</p>
+                    <span>Coming soon</span>
+                </div>
+                <div class="lock">🔒</div>
+            </div>
+
+        </section>
+
+        <nav class="bottom-nav">
+            <button class="nav-item selected" data-page="home">
+                <span>🏠</span>
+                <small>Home</small>
+            </button>
+            <button class="nav-item" data-page="learn">
+                <span>📚</span>
+                <small>Learn</small>
+            </button>
+            <button class="nav-item" data-page="quiz">
+                <span>🧠</span>
+                <small>Quiz</small>
+            </button>
+            <button class="nav-item" data-page="profile">
+                <span>👤</span>
+                <small>Profile</small>
+            </button>
+        </nav>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
