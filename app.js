@@ -7,6 +7,29 @@ let currentWord = 0;
 const learningPath = document.getElementById("learning-path");
 const vocabularyScreen = document.getElementById("vocabulary-screen");
 
+async function updateWordCount() {
+    try {
+        const response = await fetch(
+            `${API_URL}/api/vocabulary?level=A1`
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load vocabulary count");
+        }
+
+        const words = await response.json();
+
+        document.getElementById("lesson-word-count").textContent =
+            `${words.length} words · Beginner`;
+
+    } catch (error) {
+        console.error("Word count error:", error);
+
+        document.getElementById("lesson-word-count").textContent =
+            "Beginner";
+    }
+}
+
 async function openVocabulary() {
 
     try {
@@ -103,3 +126,5 @@ document.getElementById("ok-button").addEventListener("click", () => {
 
     currentWord = 0;
 });
+
+updateWordCount();
