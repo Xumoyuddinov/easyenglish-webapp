@@ -7,7 +7,7 @@ let currentWord = 0;
 const learningPath = document.getElementById("learning-path");
 const vocabularyScreen = document.getElementById("vocabulary-screen");
 
-async function openVocabulary() {
+async function openVocabulary() { 
 
     try {
         const response = await fetch(
