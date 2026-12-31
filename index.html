@@ -56,55 +56,48 @@
             </div>
         </section>
 
-        <section class="learning-path">
+        <section class="learning-path" id="learning-path">
 
-            <div class="lesson active" data-lesson="1">
-                <div class="lesson-icon">📖</div>
-                <div class="lesson-info">
-                    <h3>First words</h3>
-                    <p>Basic English vocabulary</p>
-                    <span>10 words · Beginner</span>
-                </div>
-                <button class="lesson-button">START</button>
-            </div>
+    <div class="lesson active">
+        <div class="lesson-icon">📖</div>
+        <div class="lesson-info">
+            <h3>First words</h3>
+            <p>Basic English vocabulary</p>
+            <span>10 words · Beginner</span>
+        </div>
+        <button class="lesson-button" id="open-lesson">
+            START
+        </button>
+    </div>
 
-            <div class="path-line"></div>
+</section>
 
-            <div class="lesson locked">
-                <div class="lesson-icon">🏡</div>
-                <div class="lesson-info">
-                    <h3>Everyday life</h3>
-                    <p>Daily activities and verbs</p>
-                    <span>Coming soon</span>
-                </div>
-                <div class="lock">🔒</div>
-            </div>
+<section id="vocabulary-screen" class="vocabulary-screen hidden">
 
-            <div class="path-line"></div>
+    <button id="back-button">← Back to lessons</button>
 
-            <div class="lesson locked">
-                <div class="lesson-icon">🌍</div>
-                <div class="lesson-info">
-                    <h3>Around the world</h3>
-                    <p>Places and travel</p>
-                    <span>Coming soon</span>
-                </div>
-                <div class="lock">🔒</div>
-            </div>
+    <div class="vocab-progress">
+        <span id="word-position">Word 1 of 10</span>
+        <span>A1 Beginner</span>
+    </div>
 
-            <div class="path-line"></div>
+    <div class="word-card">
+        <div class="word-label">ENGLISH WORD</div>
+        <h1 id="english-word">Apple</h1>
+        <h2 id="uzbek-word">Olma</h2>
 
-            <div class="lesson locked">
-                <div class="lesson-icon">💬</div>
-                <div class="lesson-info">
-                    <h3>Speak English</h3>
-                    <p>Practice conversations</p>
-                    <span>Coming soon</span>
-                </div>
-                <div class="lock">🔒</div>
-            </div>
+        <div class="example-box">
+            <p>Example sentence</p>
+            <h3 id="example-sentence">I eat an apple.</h3>
+        </div>
+    </div>
 
-        </section>
+    <div class="vocab-controls">
+        <button id="previous-word">← Previous</button>
+        <button id="next-word">Next →</button>
+    </div>
+
+</section>
 
         <nav class="bottom-nav">
             <button class="nav-item selected" data-page="home">
