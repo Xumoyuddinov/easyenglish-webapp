@@ -269,10 +269,10 @@ button:active {
         border-radius: 0 0 22px 22px;
     }
 }
+
 .hidden {
     display: none !important;
 }
-/* VOCABULARY SCREEN */
 
 #back-button {
     background: #254a35;
@@ -352,5 +352,53 @@ button:active {
 }
 
 #previous-word {
+    background: #294b36;
+}
+
+/* LESSON COMPLETION SCREEN */
+
+.completion-screen {
+    background: #1c3829;
+    border: 1px solid #31543d;
+    border-radius: 22px;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.completion-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.completion-screen h2 {
+    color: #78d978;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.completion-screen p {
+    color: #a5bdad;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.completion-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.completion-buttons button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: #42ae45;
+}
+
+#more-words-button {
     background: #294b36;
 }
