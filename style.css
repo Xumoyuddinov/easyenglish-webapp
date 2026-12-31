@@ -269,3 +269,88 @@ button:active {
         border-radius: 0 0 22px 22px;
     }
 }
+.hidden {
+    display: none !important;
+}
+/* VOCABULARY SCREEN */
+
+#back-button {
+    background: #254a35;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+.vocab-progress {
+    display: flex;
+    justify-content: space-between;
+    color: #a5bdad;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.word-card {
+    background: #1c3829;
+    border: 1px solid #31543d;
+    border-radius: 22px;
+    padding: 30px 20px;
+    text-align: center;
+    min-height: 280px;
+}
+
+.word-label {
+    color: #78d978;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.word-card h1 {
+    font-size: 38px;
+    margin: 25px 0 10px;
+}
+
+.word-card h2 {
+    color: #78d978;
+    font-size: 24px;
+}
+
+.example-box {
+    background: #294b36;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 30px;
+}
+
+.example-box p {
+    color: #a5bdad;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.example-box h3 {
+    font-size: 15px;
+}
+
+.vocab-controls {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.vocab-controls button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 13px;
+    background: #42ae45;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#previous-word {
+    background: #294b36;
+}
