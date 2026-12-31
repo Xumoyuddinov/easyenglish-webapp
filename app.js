@@ -7,7 +7,7 @@ let currentWord = 0;
 const learningPath = document.getElementById("learning-path");
 const vocabularyScreen = document.getElementById("vocabulary-screen");
 
-async function openVocabulary() { 
+async function openVocabulary() {
 
     try {
         const response = await fetch(
@@ -92,7 +92,7 @@ document.getElementById("back-button").addEventListener("click", () => {
 document.getElementById("ok-button").addEventListener("click", () => {
 
     document.getElementById("completion-screen").classList.add("hidden");
-
+    document.getElementById("open-lesson").textContent = "RESTART";
     vocabularyScreen.classList.add("hidden");
     learningPath.classList.remove("hidden");
 
