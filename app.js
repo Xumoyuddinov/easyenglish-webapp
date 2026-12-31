@@ -68,11 +68,13 @@ document.getElementById("next-word").addEventListener("click", () => {
     if (currentWord < vocabulary.length - 1) {
         currentWord++;
         showWord();
-    } else {
-        alert("Congratulations! You finished this lesson.");
-        vocabularyScreen.classList.add("hidden");
-        learningPath.classList.remove("hidden");
-    }
+    }  else {
+    document.querySelector(".vocab-progress").classList.add("hidden");
+    document.querySelector(".word-card").classList.add("hidden");
+    document.querySelector(".vocab-controls").classList.add("hidden");
+
+    document.getElementById("completion-screen").classList.remove("hidden");
+}
 });
 
 document.getElementById("previous-word").addEventListener("click", () => {
@@ -86,4 +88,18 @@ document.getElementById("previous-word").addEventListener("click", () => {
 document.getElementById("back-button").addEventListener("click", () => {
     vocabularyScreen.classList.add("hidden");
     learningPath.classList.remove("hidden");
+});
+document.getElementById("ok-button").addEventListener("click", () => {
+
+    document.getElementById("completion-screen").classList.add("hidden");
+
+    vocabularyScreen.classList.add("hidden");
+    learningPath.classList.remove("hidden");
+
+    // Reset the lesson for the next time
+    document.querySelector(".vocab-progress").classList.remove("hidden");
+    document.querySelector(".word-card").classList.remove("hidden");
+    document.querySelector(".vocab-controls").classList.remove("hidden");
+
+    currentWord = 0;
 });
